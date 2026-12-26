@@ -1,8 +1,2 @@
-
-import numpy as np
-
-def euclidean_distance(x: list, y: list) -> float:
-    x = np.asarray(x)
-    y = np.asarray(y)
-    diff = x - y
-    return float(np.sqrt(np.dot(diff, diff)))
+def euclidean_distance(x, y):
+    return sum((a - b) ** 2 for a, b in zip(x, y)) ** 0.5
